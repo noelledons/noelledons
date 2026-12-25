@@ -4,7 +4,7 @@
 
 ### 🚀 What I've delivered
 
-I've modernised a **legacy Django front end** into a **modular React architecture**, improving **scalability by 40%**, and built a **GPU-powered basecaller** that runs **machine learning models in the browser** in real time. I've also **led delivery** of a **Next.js, GraphQL and Contentful** site, and integrated **secure sign-in with Okta**. Today I work with **AI research and backend teams** at a start-up, turning machine learning outputs into **visualisations people can act on**. Along the way I've **mentored junior developers** through weekly workshops and **led a front-end team** building a sustainability dashboard.
+I've modernised a **legacy Django front end** into a **modular React architecture**, improving **scalability by 40%**, and built a **GPU-powered basecaller** that runs **machine learning models in the browser** in real time. I've also **led delivery** of a **Next.js, GraphQL and Contentful** site, and integrated **secure sign-in with Okta**. Today I work with **AI research and backend teams** at a start-up, turning machine learning outputs into **visualisations people can act on**. 
 
 ### 🌟 Featured project
 
