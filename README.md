@@ -8,7 +8,7 @@ I've modernised a **legacy Django front end** into a **modular React architectur
 
 ### 🌟 Featured project
 
-**[The Next Chapter](https://noelledons.github.io)** 🧭
+**[The Next Chapter](https://noelledons.github.io/the-next-chapter/)** 🧭
 A decision-making tool for women working out what comes next, taking them from clarity to a decision to action.
 
 
